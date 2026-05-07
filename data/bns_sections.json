@@ -1,0 +1,167 @@
+{
+  "BNS 303": {
+    "title": "Theft",
+    "category": "Property Crime",
+    "description": "Whoever dishonestly moves any property"
+  },
+  "BNS 304": {
+    "title": "Snatching",
+    "category": "Property Crime",
+    "description": "Whoever voluntarily snatches any movable property from another person"
+  },
+  "BNS 305": {
+    "title": "Theft in a dwelling house, or means of transportation or place of worship, etc",
+    "category": "Property Crime",
+    "description": "Whoever commits theft in any building, tent or vessel used as a human dwelling or used for the custody of property; or of any means of transport used for the transport of goods or passengers; or of any article or goods from any means of transport used for the transport of goods or passengers; or of idol or icon in any place of worship; or of any property of the Government or of a local authority"
+  },
+  "BNS 306": {
+    "title": "Mischief of property by conversion of its nature",
+    "category": "Property Crime",
+    "description": "Whoever causes any change or destruction in any property"
+  },
+  "BNS 307": {
+    "title": "Mischief of property by removing it from possession",
+    "category": "Property Crime",
+    "description": "Whoever dishonestly removes any movable property"
+  },
+  "BNS 308": {
+    "title": "Extortion and punishment for extortion",
+    "category": "Robbery/Extortion",
+    "description": "Whoever intentionally puts any person in fear of injury to that person or any other"
+  },
+  "BNS 309": {
+    "title": "Attempt to extort",
+    "category": "Robbery/Extortion",
+    "description": "Whoever attempts to commit extortion"
+  },
+  "BNS 310": {
+    "title": "Extortion by putting person in fear of death or hurt",
+    "category": "Robbery/Extortion",
+    "description": "Whoever puts any person in fear of death or hurt"
+  },
+  "BNS 311": {
+    "title": "Voluntarily causing hurt by dangerous weapons",
+    "category": "Violent Crime",
+    "description": "Whoever voluntarily causes hurt by means of any instrument"
+  },
+  "BNS 101": {
+    "title": "Murder",
+    "category": "Violent Crime",
+    "description": "Whoever causes death by doing an act"
+  },
+  "BNS 103": {
+    "title": "Punishment for murder",
+    "category": "Violent Crime",
+    "description": "Punishment for murder"
+  },
+  "BNS 104": {
+    "title": "Attempt to murder",
+    "category": "Violent Crime",
+    "description": "Whoever attempts to commit murder"
+  },
+  "BNS 105": {
+    "title": "Culpable homicide not amounting to murder",
+    "category": "Violent Crime",
+    "description": "Culpable homicide not amounting to murder"
+  },
+  "BNS 136": {
+    "title": "Kidnapping",
+    "category": "Violent Crime",
+    "description": "Whoever takes or entices any minor or person of unsound mind"
+  },
+  "BNS 137": {
+    "title": "Kidnapping in order to murder",
+    "category": "Violent Crime",
+    "description": "Kidnapping in order to murder"
+  },
+  "BNS 138": {
+    "title": "Kidnapping in order to cause grievous hurt",
+    "category": "Violent Crime",
+    "description": "Kidnapping in order to cause grievous hurt"
+  },
+  "BNS 139": {
+    "title": "Kidnapping in order to compel sexual intercourse",
+    "category": "Violent Crime",
+    "description": "Kidnapping in order to compel sexual intercourse"
+  },
+  "BNS 115": {
+    "title": "Criminal force",
+    "category": "Violent Crime",
+    "description": "Whoever intentionally uses force to any person"
+  },
+  "BNS 116": {
+    "title": "Voluntarily causing hurt",
+    "category": "Violent Crime",
+    "description": "Whoever voluntarily causes hurt"
+  },
+  "BNS 117": {
+    "title": "Voluntarily causing grievous hurt",
+    "category": "Violent Crime",
+    "description": "Whoever voluntarily causes grievous hurt"
+  },
+  "BNS 118": {
+    "title": "Voluntarily causing hurt by dangerous weapons or means",
+    "category": "Violent Crime",
+    "description": "Whoever voluntarily causes hurt by dangerous weapons"
+  },
+  "BNS 345": {
+    "title": "Punishment for house-trespass",
+    "category": "Property Crime",
+    "description": "Punishment for house-trespass"
+  },
+  "BNS 346": {
+    "title": "House-trespass or lurking in house-trespass",
+    "category": "Property Crime",
+    "description": "House-trespass or lurking house-trespass"
+  },
+  "BNS 347": {
+    "title": "House-trespass after preparation for causing hurt, assault, or wrongful restraint",
+    "category": "Property Crime",
+    "description": "House-trespass after preparation for causing hurt"
+  },
+  "BNS 348": {
+    "title": "House-trespass after preparation for causing death or grievous hurt",
+    "category": "Property Crime",
+    "description": "House-trespass after preparation for causing death"
+  },
+  "BNS 316": {
+    "title": "Cheating by personationation",
+    "category": "Financial Crime",
+    "description": "Cheating by personationation"
+  },
+  "BNS 317": {
+    "title": "Cheating",
+    "category": "Financial Crime",
+    "description": "Whoever cheats"
+  },
+  "BNS 318": {
+    "title": "Punishment for cheating",
+    "category": "Financial Crime",
+    "description": "Punishment for cheating"
+  },
+  "BNS 319": {
+    "title": "Cheating by dishonestly making delivery of property",
+    "category": "Financial Crime",
+    "description": "Cheating by dishonestly making delivery of property"
+  },
+  "BNS 335": {
+    "title": "Forgery",
+    "category": "Financial Crime",
+    "description": "Whoever makes any false document"
+  },
+  "BNS 336": {
+    "title": "Using forged document as genuine",
+    "category": "Financial Crime",
+    "description": "Using forged document as genuine"
+  },
+  "BNS 338": {
+    "title": "Making false document",
+    "category": "Financial Crime",
+    "description": "Making false document"
+  },
+  "BNS 331": {
+    "title": "Punishment for voluntarily causing hurt",
+    "category": "Violent Crime",
+    "description": "Whoever voluntarily causes hurt shall be punished with imprisonment of either description for a term which may extend to one year, or with fine which may extend to five thousand rupees, or with both"
+  }
+}

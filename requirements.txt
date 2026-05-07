@@ -1,0 +1,58 @@
+# AI-Based BNS Section Recommendation System - Requirements
+
+# Core Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+jinja2==3.1.2
+
+# Database
+pymongo==4.6.0
+motor==3.3.2
+
+# HTTP Client
+aiohttp==3.9.1
+httpx==0.25.2
+
+# Data Validation
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# Environment Variables
+python-dotenv==1.0.0
+
+# JSON Processing
+orjson==3.9.10
+
+# Async Support
+asyncio==3.4.3
+
+# Logging
+structlog==23.2.0
+
+# Date/Time Processing
+python-dateutil==2.8.2
+
+# Security
+cryptography>=41.0.0
+passlib[bcrypt]==1.7.4
+
+# CORS Support
+python-jose[cryptography]==3.3.0
+
+# Validation
+email-validator==2.1.0
+
+# Development Dependencies (optional)
+pytest==7.4.3
+pytest-asyncio==0.21.1
+black==23.11.0
+flake8==6.1.0
+mypy==1.7.1
+
+# Monitoring (optional)
+prometheus-client==0.19.0
+
+# Utilities
+click==8.1.7
+rich==13.7.0

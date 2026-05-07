@@ -1,0 +1,37 @@
+{
+  "bns_sections": {
+    "304": {
+      "title": "Snatching",
+      "description": "Theft is snatching if, in order to commit theft, the offender suddenly or quickly or forcibly seizes or secures or grabs or takes away from any person or from his possession any movable property.",
+      "punishment": "Imprisonment of either description for a term which may extend to three years, and shall also be liable to fine.",
+      "source": "Bharatiya Nyaya Sanhita, 2023 - Section 304",
+      "verified": true
+    },
+    "305": {
+      "title": "Theft in a dwelling house, or means of transportation or place of worship, etc",
+      "description": "Whoever commits theft- (a) in any building, tent or vessel used as a human dwelling or used for the custody of property; or (b) of any means of transport used for the transport of goods or passengers; or (c) of any article or goods from any means of transport used for the transport of goods or passengers; or (d) of idol or icon in any place of worship; or (e) of any property of the Government or of a local authority.",
+      "punishment": "Imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
+      "source": "Bharatiya Nyaya Sanhita, 2023 - Section 305",
+      "verified": true
+    },
+    "308": {
+      "title": "Extortion",
+      "description": "Whoever intentionally puts any person in fear of any injury to that person, or to any other, and thereby dishonestly induces the person so put in fear to deliver to any person any property, or valuable security or anything signed or sealed which may be converted into a valuable security, commits extortion.",
+      "punishment": "Imprisonment of either description for a term which may extend to seven years, or with fine, or with both.",
+      "source": "Bharatiya Nyaya Sanhita, 2023 - Section 308",
+      "verified": true
+    }
+  },
+  "metadata": {
+    "last_updated": "2025-06-17",
+    "source_verification": {
+      "primary_sources": [
+        "AapTaxLaw Legal Database - https://www.aaptaxlaw.com/",
+        "Bureau of Police Research and Development (BPRD) Official Handbook",
+        "Online Law Connect - https://onlinelawconnect.com/"
+      ],
+      "verification_status": "Verified against multiple legal databases",
+      "legal_compliance": "Section titles and content verified as per Bharatiya Nyaya Sanhita, 2023"
+    }
+  }
+}

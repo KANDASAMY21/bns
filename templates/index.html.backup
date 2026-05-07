@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Based IPC/BNS Section Recommendation System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-police">
+        <div class="container">
+            <a class="navbar-brand" href="/">
+                <i class="bi bi-shield-fill-check me-2"></i>
+                IPC/BNS AI System
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="/">
+                            <i class="bi bi-house-fill me-1"></i>Dashboard
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/history">
+                            <i class="bi bi-clock-history me-1"></i>History
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container-fluid py-4">
+        <!-- Header -->
+        <div class="row mb-4">
+            <div class="col-12">
+                <div class="card bg-police-dark text-white">
+                    <div class="card-body text-center">
+                        <h1 class="display-4 mb-3">
+                            <i class="bi bi-shield-fill-check me-3"></i>
+                            AI-Based IPC/BNS Section Recommendation System
+                        </h1>
+                        <p class="lead mb-0">
+                            Intelligent Legal Section Prediction for Crime Reports
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Statistics Cards -->
+        <div class="row mb-4" id="statsRow">
+            <div class="col-md-3 mb-3">
+                <div class="card bg-police text-white h-100">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h6 class="card-subtitle mb-2">Total Cases</h6>
+                                <h3 class="card-title mb-0" id="totalCases">-</h3>
+                            </div>
+                            <i class="bi bi-file-earmark-text fs-1 opacity-50"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 mb-3">
+                <div class="card bg-success text-white h-100">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h6 class="card-subtitle mb-2">Predictions</h6>
+                                <h3 class="card-title mb-0" id="totalPredictions">-</h3>
+                            </div>
+                            <i class="bi bi-cpu fs-1 opacity-50"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 mb-3">
+                <div class="card bg-warning text-white h-100">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h6 class="card-subtitle mb-2">Recent Activity</h6>
+                                <h3 class="card-title mb-0" id="recentActivity">-</h3>
+                            </div>
+                            <i class="bi bi-clock-fill fs-1 opacity-50"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 mb-3">
+                <div class="card bg-info text-white h-100">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h6 class="card-subtitle mb-2">System Status</h6>
+                                <h3 class="card-title mb-0" id="systemStatus">
+                                    <span class="badge bg-success">Healthy</span>
+                                </h3>
+                            </div>
+                            <i class="bi bi-heart-pulse-fill fs-1 opacity-50"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content Area -->
+        <div class="row">
+            <!-- Batch Upload Section -->
+            <div class="col-lg-8 mx-auto mb-4">
+                <div class="card border-0 shadow-sm">
+                    <div class="card-header bg-police text-white">
+                        <h5 class="mb-0 text-center">
+                            <i class="bi bi-cloud-upload me-2"></i>
+                            Batch Upload JSON for IPC/BNS Prediction
+                        </h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <form id="batchUploadForm" enctype="multipart/form-data">
+                                    <div class="mb-3">
+                                        <label for="jsonFile" class="form-label">Select JSON File</label>
+                                        <input type="file" class="form-control" id="jsonFile" accept=".json" required>
+                                        <div class="form-text">
+                                            Upload a JSON file containing crime data (single object or array)
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="mb-3">
+                                        <div class="alert alert-info">
+                                            <i class="bi bi-info-circle me-2"></i>
+                                            <strong>Expected Format:</strong><br>
+                                            JSON file with crime fields like:<br>
+                                            <code>crimeType, caseRef, officer, address, details</code>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="d-grid">
+                                        <button type="submit" class="btn btn-police btn-lg" id="uploadBtn">
+                                            <i class="bi bi-upload me-2"></i>Upload & Process
+                                        </button>
+                                    </div>
+                                </form>
+                            </div>
+                            
+                            <div class="col-md-6">
+                                <div class="card bg-light">
+                                    <div class="card-body">
+                                        <h6 class="card-title">
+                                            <i class="bi bi-file-earmark-text me-2"></i>
+                                            Sample JSON Format
+                                        </h6>
+                                        <pre class="small"><code>[
+  {
+    "crimeType": "snatching",
+    "caseRef": "142/2025",
+    "officer": "SI U.K. SAHU",
+    "address": "Test PS",
+    "details": "Snatching incident"
+  }
+]</code></pre>
+                                        <div class="mt-3">
+                                            <small class="text-muted">
+                                                <strong>Supported Crime Types:</strong><br>
+                                                theft, snatching, robbery, murder, kidnapping, cheating, assault, burglary, fraud, other
+                                            </small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Batch Results -->
+                        <div id="batchResults" class="mt-4" style="display: none;">
+                            <div class="card border-success">
+                                <div class="card-header bg-success text-white">
+                                    <h6 class="mb-0">
+                                        <i class="bi bi-check-circle me-2"></i>Batch Processing Results
+                                    </h6>
+                                </div>
+                                <div class="card-body">
+                                    <div id="batchSummary"></div>
+                                    <div id="batchDetails"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+                            </div>
+            </div>
+
+            <!-- Prediction Results -->
+            <div class="col-lg-6 mb-4">
+                <div class="card h-100">
+                    <div class="card-header bg-police text-white">
+                        <h5 class="mb-0">
+                            <i class="bi bi-lightbulb me-2"></i>
+                            Prediction Results
+                        </h5>
+                    </div>
+                    <div class="card-body">
+                        <!-- Loading State -->
+                        <div id="loadingState" class="text-center py-5" style="display: none;">
+                            <div class="spinner-border text-police mb-3" role="status">
+                                <span class="visually-hidden">Loading...</span>
+                            </div>
+                            <h6>Analyzing crime report...</h6>
+                            <p class="text-muted">AI is processing the details to predict relevant sections</p>
+                        </div>
+
+                        <!-- Empty State -->
+                        <div id="emptyState" class="text-center py-5">
+                            <i class="bi bi-file-earmark-text fs-1 text-muted mb-3"></i>
+                            <h6>No Predictions Yet</h6>
+                            <p class="text-muted">Submit a crime report to get AI-powered section predictions</p>
+                        </div>
+
+                        <!-- Results State -->
+                        <div id="resultsState" style="display: none;">
+                            <div class="mb-3">
+                                <span class="badge bg-police fs-6" id="crimeCategoryBadge">-</span>
+                                <span class="badge bg-secondary fs-6 ms-2" id="severityBadge">-</span>
+                            </div>
+                            
+                            <div id="predictedSections">
+                                <!-- Sections will be populated here -->
+                            </div>
+                            
+                            <div class="mt-4">
+                                <h6>Processing Information</h6>
+                                <div class="row">
+                                    <div class="col-6">
+                                        <small class="text-muted">Processing Time</small>
+                                        <div id="processingTime">-</div>
+                                    </div>
+                                    <div class="col-6">
+                                        <small class="text-muted">Prediction ID</small>
+                                        <div id="predictionId">-</div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="d-grid gap-2 mt-3">
+                                <button class="btn btn-outline-police" onclick="savePrediction()">
+                                    <i class="bi bi-save me-2"></i>Save Prediction
+                                </button>
+                                <button class="btn btn-outline-secondary" onclick="clearResults()">
+                                    <i class="bi bi-arrow-clockwise me-2"></i>New Analysis
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recent Predictions -->
+        <div class="row">
+            <div class="col-12">
+                <div class="card">
+                    <div class="card-header bg-police text-white d-flex justify-content-between align-items-center">
+                        <h5 class="mb-0">
+                            <i class="bi bi-clock-history me-2"></i>
+                            Recent Predictions
+                        </h5>
+                        <a href="/history" class="btn btn-sm btn-outline-light">
+                            View All <i class="bi bi-arrow-right ms-1"></i>
+                        </a>
+                    </div>
+                    <div class="card-body">
+                        <div class="table-responsive">
+                            <table class="table table-hover" id="recentPredictionsTable">
+                                <thead>
+                                    <tr>
+                                        <th>Case Reference</th>
+                                        <th>Crime Type</th>
+                                        <th>Officer</th>
+                                        <th>Predicted Sections</th>
+                                        <th>Confbrity</th>
+                                        <th>Timestamp</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td colspan="6" class="text-center text-muted">No recent predictions</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-police-dark text-white py-3 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">© 2024 AI-Based IPC/BNS Section Recommendation System</p>
+            <small class="text-muted">Powered by Groq AI & MongoDB</small>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/static/script.js"></script>
+</body>
+</html>
